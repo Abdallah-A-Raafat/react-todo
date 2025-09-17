@@ -1,0 +1,91 @@
+.calendar-card {
+  max-width: 800px;
+  margin: 40px auto;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+}
+
+.calendar-title {
+  text-align: center;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.calendar-task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.calendar-task-pill {
+  font-size: 12px;
+  color: var(--color-text);
+  background: rgba(139,92,246,0.12);
+  border-radius: 6px;
+  margin: 1px;
+  padding: 0 4px;
+}
+
+/* Tweak react-calendar defaults to better match the theme */
+.react-calendar {
+  border: none;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 8px;
+  
+}
+
+/* Ensure day numbers have readable color and not the global button style */
+.react-calendar button {
+  background: transparent;
+  color: var(--color-text);
+  box-shadow: none;
+  border: none;
+}
+
+.react-calendar__month-view__days__day--weekend {
+  color: #ef4444;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: var(--color-muted);
+}
+
+.react-calendar__navigation button {
+  color: var(--color-primary-600);
+  font-weight: 700;
+  
+}
+
+.react-calendar__tile--now {
+  background: rgba(34,197,94,0.12);
+  border-radius: var(--radius-sm);
+}
+
+.react-calendar__tile--active,
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background: rgba(139,92,246,0.12);
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 640px) {
+  .calendar-card {
+    margin: 20px auto;
+    padding: 16px;
+  }
+  .calendar-title {
+    font-size: 1.6rem;
+  }
+  .react-calendar {
+    padding: 4px;
+  }
+  .calendar-task-pill {
+    font-size: 11px;
+  }
+}
+
